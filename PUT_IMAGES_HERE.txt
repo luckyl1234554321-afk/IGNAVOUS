@@ -1,0 +1,18 @@
+IGNAVOUS WEBSITE - ASSETS FOLDER GUIDE
+======================================
+
+Is folder (assets) mein apni images ko neeche diye gaye exact naamon se save karein:
+
+1. banner.png        -> Header ke background banner ke liye
+2. avatar.png        -> Beech mein gol profile photo ke liye
+3. featured-1.png    -> Featured folder slider ki 1st image
+4. featured-2.png    -> Featured folder slider ki 2nd image
+5. featured-3.png    -> Featured folder slider ki 3rd image
+6. art-1.png         -> Portfolio gallery slot 1
+7. art-2.png         -> Portfolio gallery slot 2
+8. art-3.png         -> Portfolio gallery slot 3
+9. art-4.png         -> Portfolio gallery slot 4
+10. art-5.png        -> Portfolio gallery slot 5
+11. og-cover.png     -> (Optional) Social media link preview ke liye
+
+Note: index.html mein CONFIG section ke andar apna asli UPI ID update karna na bhoolein.
